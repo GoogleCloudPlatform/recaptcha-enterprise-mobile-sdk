@@ -5,7 +5,7 @@ Enterprise Mobile and a local running server.
 
 ## Install dependencies
 
-To install all the dependencies of this server please run:
+The server requires Python 3.11 or newer. To install its dependencies, run:
 
 ```bash
 pip3 install -r requirements.txt
