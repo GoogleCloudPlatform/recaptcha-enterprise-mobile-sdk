@@ -39,8 +39,8 @@ let package = Package(
     .binaryTarget(
       name: "RecaptchaEnterpriseSDK",
      url:
-       "https://dl.google.com/recaptchaenterprise/v18.10.0-beta01/RecaptchaEnterpriseSDK_iOS_xcframework/recaptcha-sdk-xcframework.xcframework-signed.zip",
-     checksum: "24c2bd46dcdf52ef0450b9469814bbcafdfcc65930f10134d1096870a63d012a"
+       "https://dl.google.com/recaptchaenterprise/v18.10.0/RecaptchaEnterpriseSDK_iOS_xcframework/recaptcha-sdk-xcframework.xcframework-signed.zip",
+     checksum: "2560806880752d22b76d30783d4033ef8dca1de24e5a73210666581d354535fb"
     ),
     .target(
       name: "RecaptchaEnterprise",
